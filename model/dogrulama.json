@@ -1,0 +1,1198 @@
+{
+  "python": "3.13.7",
+  "mimari": [
+    656,
+    48,
+    24,
+    12
+  ],
+  "parametre_sayisi": 33012,
+  "egitim": 384,
+  "ozgun_egitim": 96,
+  "test": 36,
+  "test_egitim_tam_metin_kesisimi": 0,
+  "etiketler": [
+    14,
+    16,
+    24,
+    26,
+    32,
+    38,
+    42,
+    46,
+    49,
+    52,
+    35,
+    72
+  ],
+  "matris_sutunlari": [
+    14,
+    16,
+    24,
+    25,
+    26,
+    32,
+    35,
+    38,
+    42,
+    46,
+    49,
+    52,
+    72,
+    null
+  ],
+  "olcumler": {
+    "kural": {
+      "dogru": 24,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.7055555555555556,
+      "cekimser": 5,
+      "siniflar": [
+        {
+          "sayfa": 14,
+          "dogru": 1,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "sayfa": 16,
+          "dogru": 2,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "sayfa": 24,
+          "dogru": 3,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.7499999999999999
+        },
+        {
+          "sayfa": 26,
+          "dogru": 2,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        {
+          "sayfa": 32,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 38,
+          "dogru": 1,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "sayfa": 42,
+          "dogru": 1,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "sayfa": 46,
+          "dogru": 3,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.7499999999999999
+        },
+        {
+          "sayfa": 49,
+          "dogru": 1,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        {
+          "sayfa": 52,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 35,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 72,
+          "dogru": 1,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        }
+      ],
+      "karisiklik_matrisi": [
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "ag": {
+      "dogru": 34,
+      "accuracy": 0.9444444444444444,
+      "macro_f1": 0.9436507936507937,
+      "cekimser": 0,
+      "siniflar": [
+        {
+          "sayfa": 14,
+          "dogru": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "sayfa": 16,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 24,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 26,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 32,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 38,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 42,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 46,
+          "dogru": 2,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "sayfa": 49,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 52,
+          "dogru": 2,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        {
+          "sayfa": 35,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 72,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      ],
+      "karisiklik_matrisi": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ]
+      ]
+    },
+    "birlesik": {
+      "dogru": 32,
+      "accuracy": 0.8888888888888888,
+      "macro_f1": 0.9095238095238095,
+      "cekimser": 1,
+      "siniflar": [
+        {
+          "sayfa": 14,
+          "dogru": 2,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "sayfa": 16,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 24,
+          "dogru": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "sayfa": 26,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 32,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 38,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 42,
+          "dogru": 2,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "sayfa": 46,
+          "dogru": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        {
+          "sayfa": 49,
+          "dogru": 2,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "sayfa": 52,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 35,
+          "dogru": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        {
+          "sayfa": 72,
+          "dogru": 2,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        }
+      ],
+      "karisiklik_matrisi": [
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "tahminler": [
+    {
+      "soru": "Forward ve spot arasındaki fark nedir",
+      "hedef": 14,
+      "ag": 14,
+      "skor": 0.9999820082003316,
+      "kural": 14,
+      "birlesik": 14
+    },
+    {
+      "soru": "Valör tarihi neden önemlidir",
+      "hedef": 14,
+      "ag": 14,
+      "skor": 0.9993483363982714,
+      "kural": null,
+      "birlesik": 14
+    },
+    {
+      "soru": "Dövizi ileride teslim etmek nasıl çalışır",
+      "hedef": 14,
+      "ag": 14,
+      "skor": 0.998911153772099,
+      "kural": 24,
+      "birlesik": 24
+    },
+    {
+      "soru": "Alışla satış arasındaki makas neyi değiştirir",
+      "hedef": 16,
+      "ag": 16,
+      "skor": 0.9932841173061099,
+      "kural": 16,
+      "birlesik": 16
+    },
+    {
+      "soru": "Stop emri hangi amaçla verilir",
+      "hedef": 16,
+      "ag": 16,
+      "skor": 0.9977376066387388,
+      "kural": 26,
+      "birlesik": 16
+    },
+    {
+      "soru": "Bir pip ne kadar",
+      "hedef": 16,
+      "ag": 16,
+      "skor": 0.9766873703114956,
+      "kural": 16,
+      "birlesik": 16
+    },
+    {
+      "soru": "Merkez bankaları dövizi nasıl etkiler",
+      "hedef": 24,
+      "ag": 24,
+      "skor": 0.9996704556315842,
+      "kural": 24,
+      "birlesik": 24
+    },
+    {
+      "soru": "Siyasi gerginlikte güvenli liman aranır mı",
+      "hedef": 24,
+      "ag": 24,
+      "skor": 0.9879611616969648,
+      "kural": 24,
+      "birlesik": 24
+    },
+    {
+      "soru": "Faiz artışı kuru etkiler mi",
+      "hedef": 24,
+      "ag": 24,
+      "skor": 0.8538516315627357,
+      "kural": 24,
+      "birlesik": 24
+    },
+    {
+      "soru": "İstihdam rakamı tahmini aşarsa ne olur",
+      "hedef": 26,
+      "ag": 26,
+      "skor": 0.9999921248049096,
+      "kural": 26,
+      "birlesik": 26
+    },
+    {
+      "soru": "Enflasyon beklenenden düşük geldiğinde neye bakılır",
+      "hedef": 26,
+      "ag": 26,
+      "skor": 0.8821413008316904,
+      "kural": 46,
+      "birlesik": 26
+    },
+    {
+      "soru": "Büyüme verisini nasıl okuyayım",
+      "hedef": 26,
+      "ag": 26,
+      "skor": 0.9839365463172776,
+      "kural": 26,
+      "birlesik": 26
+    },
+    {
+      "soru": "Hareketli ortalamalar trendi gösterir mi",
+      "hedef": 32,
+      "ag": 32,
+      "skor": 0.999999844202987,
+      "kural": 32,
+      "birlesik": 32
+    },
+    {
+      "soru": "RSI nerede kullanılır",
+      "hedef": 32,
+      "ag": 32,
+      "skor": 0.4400552443411099,
+      "kural": 32,
+      "birlesik": 32
+    },
+    {
+      "soru": "Grafikteki mumlar ne anlatır",
+      "hedef": 32,
+      "ag": 32,
+      "skor": 0.9998994697712054,
+      "kural": 32,
+      "birlesik": 32
+    },
+    {
+      "soru": "Korelasyonun kalıcı olduğunu nasıl anlarız",
+      "hedef": 38,
+      "ag": 38,
+      "skor": 0.9997454538024343,
+      "kural": 38,
+      "birlesik": 38
+    },
+    {
+      "soru": "İki varlık neden beraber hareket eder",
+      "hedef": 38,
+      "ag": 38,
+      "skor": 0.9997732453493244,
+      "kural": null,
+      "birlesik": 38
+    },
+    {
+      "soru": "Tahvil ile kur arasındaki bağlantı nedir",
+      "hedef": 38,
+      "ag": 38,
+      "skor": 0.9999269962467349,
+      "kural": 24,
+      "birlesik": 38
+    },
+    {
+      "soru": "Aşırı özgüvenin sakıncası nedir",
+      "hedef": 42,
+      "ag": 42,
+      "skor": 0.9984434564562183,
+      "kural": null,
+      "birlesik": 42
+    },
+    {
+      "soru": "Yalnızca fikrimi doğrulayan haberlere bakıyorum",
+      "hedef": 42,
+      "ag": 42,
+      "skor": 0.9618391494631184,
+      "kural": 46,
+      "birlesik": 46
+    },
+    {
+      "soru": "İşlem psikolojisi neden önemli",
+      "hedef": 42,
+      "ag": 42,
+      "skor": 0.9606555629264201,
+      "kural": 42,
+      "birlesik": 42
+    },
+    {
+      "soru": "Haber zaten fiyatlanmış olabilir mi",
+      "hedef": 46,
+      "ag": 46,
+      "skor": 0.9997355070235471,
+      "kural": 46,
+      "birlesik": 46
+    },
+    {
+      "soru": "Başkanın konuşması nasıl okunur",
+      "hedef": 46,
+      "ag": 46,
+      "skor": 0.99939721192876,
+      "kural": 46,
+      "birlesik": 46
+    },
+    {
+      "soru": "Piyasa bir açıklamayı önceden hesaba katmış mıdır",
+      "hedef": 46,
+      "ag": 52,
+      "skor": 0.31856448672000376,
+      "kural": 46,
+      "birlesik": 46
+    },
+    {
+      "soru": "Kaldıracın sermayeye etkisi nedir",
+      "hedef": 49,
+      "ag": 49,
+      "skor": 0.9999978359965613,
+      "kural": 25,
+      "birlesik": 49
+    },
+    {
+      "soru": "On kat kaldıraç kullanınca ne olur",
+      "hedef": 49,
+      "ag": 49,
+      "skor": 0.9984378846164579,
+      "kural": 49,
+      "birlesik": 49
+    },
+    {
+      "soru": "Serbest sermayem nasıl hesaplanır",
+      "hedef": 49,
+      "ag": 49,
+      "skor": 0.9998773861231913,
+      "kural": 25,
+      "birlesik": 25
+    },
+    {
+      "soru": "Kaç lot ile işlem açmalıyım",
+      "hedef": 52,
+      "ag": 14,
+      "skor": 0.9425616145907557,
+      "kural": 52,
+      "birlesik": 52
+    },
+    {
+      "soru": "Pozisyonumu nasıl boyutlandırırım",
+      "hedef": 52,
+      "ag": 52,
+      "skor": 0.9999393399849619,
+      "kural": 52,
+      "birlesik": 52
+    },
+    {
+      "soru": "İşlem başına ne kadar risk alınır",
+      "hedef": 52,
+      "ag": 52,
+      "skor": 0.9999885661270422,
+      "kural": 52,
+      "birlesik": 52
+    },
+    {
+      "soru": "Direnç aşılıp geri dönülürse ne olur",
+      "hedef": 35,
+      "ag": 35,
+      "skor": 0.9954839713941913,
+      "kural": 35,
+      "birlesik": 35
+    },
+    {
+      "soru": "Sahte kırılım nasıl anlaşılır",
+      "hedef": 35,
+      "ag": 35,
+      "skor": 0.9975430442225335,
+      "kural": 35,
+      "birlesik": 35
+    },
+    {
+      "soru": "Destek altındaki kapanışı nasıl yorumlarım",
+      "hedef": 35,
+      "ag": 35,
+      "skor": 0.9989254446947333,
+      "kural": 35,
+      "birlesik": 35
+    },
+    {
+      "soru": "İşlemlerimi neden kaydetmeliyim",
+      "hedef": 72,
+      "ag": 72,
+      "skor": 0.9993711519058553,
+      "kural": null,
+      "birlesik": 72
+    },
+    {
+      "soru": "Günlük tutmanın faydası nedir",
+      "hedef": 72,
+      "ag": 72,
+      "skor": 0.9999981506177101,
+      "kural": 72,
+      "birlesik": 72
+    },
+    {
+      "soru": "İşlem sonucunu kontrol edebilir miyim",
+      "hedef": 72,
+      "ag": 72,
+      "skor": 0.5451748663948064,
+      "kural": null,
+      "birlesik": null
+    }
+  ],
+  "kaynak_sha256": {
+    "veri.txt": "b6483b94c6eac7fe871824e615d8a936088a8d287aee20792a87795b35760ad8",
+    "agirliklar.json": "1a0d15f4145fdc773ec20494eed070c8c1c1e5aedc3f492324d2675665378b24"
+  }
+}

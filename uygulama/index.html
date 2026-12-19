@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parite · Piyasa defteri</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#142f2c;font:15px/1.55 'Segoe UI',sans-serif}header,main,footer{width:min(1240px,94%);margin:auto}header,.row,form{display:flex;align-items:center;justify-content:space-between;gap:12px}header{height:82px;border-bottom:1px solid #ced7cf}.brand{font:bold 28px Georgia;letter-spacing:-1px;display:flex;align-items:center;gap:10px}small,.label{font:600 11px/1.6 'Segoe UI';letter-spacing:1.4px;text-transform:uppercase;color:#54736a}#mode{background:#dfeae0;border-radius:30px;padding:6px 14px;font-size:13px}main{display:grid;grid-template-columns:1.16fr 1fr;gap:26px;padding:26px 0 14px}section{min-width:0;height:calc(100dvh - 165px);min-height:530px;display:flex;flex-direction:column;border-radius:22px;overflow:hidden}.chat{background:white;border:1px solid #dee4dd}.intro{background:#103f39;color:white;padding:25px 30px;position:relative;overflow:hidden}.intro svg{position:absolute;right:0;bottom:0;opacity:.42;pointer-events:none}.intro small{color:#bde9cd}.intro>*:not(svg){position:relative}h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(26px,2.3vw,38px)/1.22 Georgia;margin:9px 0}h3{font-size:17px;line-height:1.36;margin:9px 0}.intro p{font-size:14px;color:#d2e6df}#log,#list{overflow:auto;scrollbar-width:thin;flex:1}#log{padding:24px}.bubble{margin-bottom:20px;white-space:pre-wrap;overflow-wrap:anywhere}.me{background:#e6f0e9;padding:12px 18px;border-radius:15px 15px 3px 15px;width:fit-content;max-width:92%;margin-left:auto}.bubble small{display:block;margin-bottom:7px}button,a{cursor:pointer;color:#186350;font:600 13px 'Segoe UI';text-decoration:none}a:hover{text-decoration:underline}button,.ref{border:1px solid #cfdfd6;padding:9px 13px;background:white;border-radius:12px;display:inline-block;margin:4px 5px 0 0}button:hover,.ref:hover{background:#edf6ee}.ref{padding:5px 9px;background:#f0f6ef}form{margin:0 20px 12px;padding:9px;border:1px solid #b9cfc5;border-radius:18px}input{min-width:0;flex:1;padding:10px;border:none;outline:none;font:15px 'Segoe UI'}form:focus-within{border-color:#28735e}form button{margin:0;background:#13483d;color:white;font-size:22px;width:45px}form button:hover{background:#276957}button:disabled{opacity:.5}.source{margin:0 22px 18px;font-size:12px;color:#576c63}.news .row{padding:4px 6px}.news h2{margin-top:3px}#stamp,footer{font-size:12px;color:#52655f}#stamp{padding:0 6px 15px}article{border:1px solid #dce1d7;background:#fffefa;border-radius:16px;padding:20px 23px;margin:0 5px 13px 0}article p{white-space:pre-line;color:#43574f;font-size:14px;margin:10px 0 12px}article small{color:#92602b}article a:last-child{float:right;margin-top:10px}footer{text-align:center;padding-bottom:10px}
+@media(max-width:780px){main{display:block;padding-top:14px}section{height:auto}.chat{height:75dvh;margin-bottom:24px}.intro{padding:21px}header{height:65px}#log{padding:18px}#list{overflow:visible}.brand{font-size:24px}}
+</style>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 35 35"><rect width="35" height="35" rx="10" fill="#123f38"/><path d="M7 24L15 12L20 21L28 9M9 28H26" stroke="#cbec9e" stroke-width="2.5" fill="none"/></svg>Parite</div><span id="mode">Bağlanıyor…</span></header>
+<main>
+<section class="chat">
+<div class="intro"><svg width="240" height="150" viewBox="0 0 240 150" id="waves"></svg><small>01 &nbsp; / &nbsp; Kitap asistanı</small><h1>Piyasayı birlikte okuyalım.</h1><p>The Art of Currency Trading · Bookey özeti</p></div>
+<div id="log" aria-live="polite"><div class="bubble"><small>Parite</small>Bir haber başlığı yaz veya beklentiyle açıklanan veriyi gir. Olası etkileri ve hangi koşullarda değişebileceğini inceleyelim. Yanıtın altındaki sayfa bağlantılarıyla kaynağı inceleyebilirsin.</div><div id="examples"></div></div>
+<form><input required maxlength="1200" placeholder="Piyasa veya kitap hakkında sor…" aria-label="Sorun"><button aria-label="Gönder">↑</button></form>
+<div class="source">Her soru bağımsız yanıtlanır. <span id="detail"></span></div>
+</section>
+<section class="news">
+<div class="row"><div><small id="date">02 &nbsp; / &nbsp; Investing Türkiye</small><h2>Günün piyasa yorumu</h2></div><button id="refresh">↻ Yenile</button></div>
+<div id="stamp"></div><div id="list"></div>
+</section></main>
+<footer>Eğitim amaçlıdır. Yatırım tavsiyesi içermez. &nbsp; · &nbsp; Yorumlar RSS başlıklarına dayanır. Canlı fiyat verisi kullanılmaz.</footer>
+<script>
+const $=s=>document.querySelector(s), log=$('#log'), input=$('input')
+let pdf=true
+for(let i=0;i<19;i++) $('#waves').insertAdjacentHTML('beforeend','<path d="M0 '+(164+i*3)+' Q80 '+(45+i*5)+' 126 '+(94+i*3)+' T254 '+(4+i*7)+'" stroke="#b6e595" fill="none"/>')
+function el(tag,t,parent,cls=''){let e=document.createElement(tag);e.className=cls;e.textContent=t;parent.append(e);return e}
+function link(parent,t,url,cls=''){let a=el('a',t,parent,cls);a.href=url;a.target='_blank';a.rel='noopener noreferrer'}
+function page(parent,n){link(parent,'PDF · s. '+n,pdf?'/book.pdf#page='+n:'/page/'+n,'ref')}
+async function api(path,data){
+ let r=await fetch('/api/'+path,data?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{})
+ if(!r.ok)throw Error();return r.json()
+}
+async function load(update=false){
+ let b=$('#refresh');b.disabled=true;b.textContent='Bekle…'
+ try{
+ let d=await api(update?'refresh':'day',update?{}:null);pdf=d.pdf
+ $('#mode').textContent=d.api?'● OpenAI yapılandırıldı':'● Yerel model'
+ $('#detail').textContent=d.api?'Soru ve ilgili kaynaklar OpenAI’ye gönderilir.':'Sayfaları sinir ağı ve kurallar seçer. Piyasa senaryoları yerel kurallarla oluşturulur.'
+ $('#date').textContent='02  /  Investing Türkiye  ·  '+d.date
+ $('#stamp').textContent=(d.errors.length?'Akışa erişilemedi ('+d.errors.join(', ')+'). Kayıtlı veriler. ':'')+'Döviz ve ekonomi · Son kayıt (TSİ) '+(d.stamp||'yok')
+ let list=$('#list');list.replaceChildren()
+ $('.news h2').textContent='Günün piyasa yorumu'
+ if(!d.items.length){
+   let archive=await api('archive')
+   $('.news h2').textContent='Arşivden örnek bülten'
+   $('#stamp').textContent=(d.errors.length?'Haber akışına ulaşılamadı. ':'Henüz eşleşen haber yok. ')+'Aşağıdaki örnekler '+archive.date+' tarihine aittir.'
+   $('#date').textContent='02  /  Investing Türkiye  ·  Arşiv'
+   d.items=archive.items
+ }
+ d.items.forEach((i,j)=>{
+ let a=el('article','',list);el('small',String(j+1).padStart(2,'0')+'   /   '+i.topic,a);el('h3',i.title,a);el('p',i.comment,a);page(a,i.page);link(a,'Investing ↗',i.url)
+ })
+ }catch{$('#stamp').textContent='Yerel sunucuya ulaşılamıyor.'}finally{b.disabled=false;b.textContent='↻ Yenile'}
+}
+$('#refresh').onclick=()=>load(true);load();setInterval(()=>load(),60000)
+for(let q of ['Bugünün haberlerini nasıl okumalıyım?','Fed faiz artırırsa EUR/USD ne olur?','ABD TÜFE beklenti %3, gerçekleşen %3,4. Altın nasıl etkilenir?','Pozisyon büyüklüğünü ne belirler?','Korelasyon ne zaman yanıltır?']){
+ el('button',q,$('#examples')).onclick=()=>{input.value=q;$('form').requestSubmit()}
+}
+$('form').onsubmit=async e=>{
+ e.preventDefault();let q=input.value.trim(),b=$('form button');if(!q||b.disabled)return
+ b.disabled=true;input.value='';$('#examples').hidden=true
+ el('div',q,log,'bubble me');let a=el('div','Kaynaklar taranıyor…',log,'bubble');log.scrollTop=log.scrollHeight
+ try{
+ let r=await api('chat',{question:q});a.replaceChildren();el('small','Parite · '+r.mode,a);el('div',r.answer,a)
+ r.pages.forEach(n=>page(a,n));r.items.forEach((i,j)=>link(a,'H'+(j+1)+' · Investing ↗',i.url,'ref'))
+ }catch{a.textContent='Yanıt alınamadı. Sunucuyu kontrol et.'}
+ b.disabled=false;input.focus();a.scrollIntoView({block:'nearest'})
+}
+</script></html>

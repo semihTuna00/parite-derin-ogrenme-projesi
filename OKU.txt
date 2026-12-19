@@ -1,0 +1,65 @@
+PARİTE  |  Derin Öğrenme Projesi
+Döviz piyasası için kaynak gösteren Türkçe soru-cevap sistemi
+
+ÇALIŞTIRMA
+1. ZIP dosyasını Windows 10/11 x64 üzerinde yazılabilir bir klasöre çıkarın.
+2. BASLAT.cmd dosyasına çift tıklayın. Yerel model için kurulum, internet
+   bağlantısı veya API anahtarı gerekmez.
+3. Tarayıcı açılmazsa http://127.0.0.1:8791 adresine gidin.
+4. Uygulamayı durdurmak için açılan terminal penceresini kapatın.
+
+KISA GÖSTERİM
+• “Pozisyon büyüklüğünü ne belirler?” sorusunu gönderin. Yanıtın altındaki
+  sayfa bağlantısından Bookey PDF'sinin 52. sayfasını açın.
+• “Korelasyon ne zaman yanıltır?” sorusunda 38. sayfayı inceleyin.
+• Bülten kartından güncel başlığa ve PDF dayanağına ayrı ayrı ulaşın.
+  Güncel eşleşme yoksa tarihli örnek bülten gösterilir. Arşivdeki başlıklar
+  günün sohbet yanıtına eklenmez.
+• TEST.cmd ile 17 otomatik yazılım testini çalıştırın.
+
+PİYASA SENARYOLARI
+• “ABD TÜFE beklenti %3, gerçekleşen %3,4. Altın nasıl etkilenir?”
+• “Fed faiz artırırsa EUR/USD ne olur?”
+• “TCMB faiz indirimi beklenti 100 gerçekleşen 200 baz puan. USD/TRY?”
+Her soruda tek olay ve aynı birimde iki değer kullanın. Yerel analiz
+(piyasa.py) kurallarla çalışır. Örnekler varsayımdır. Beklenti ve sonuç
+otomatik olarak bir ekonomik takvimden alınmaz. Karmaşık haberlerde
+bağlam yanlış anlaşılabilir. PDF bağlantıları kavramsal arka plan sunar.
+Rapor.pdf ilk sürümün modelini değerlendirir, senaryoları ölçmez.
+
+DOSYALAR
+Rapor.pdf       Araştırma sorusu, yöntem, değerlendirme ve hata analizi
+uygulama/       Python sunucusu, model çıkarımı, web arayüzü ve testler
+model/          Eğitim kodu, etiketler, ağırlıklar ve soru bazında sonuçlar
+kaynak/         Verilen Bookey özeti ve sayfa sıralı metin
+python/         CPython 3.12.10 x64 gömülü dağıtımı ve lisansı
+
+YENİDEN EĞİTİM (İSTEĞE BAĞLI)
+Uygulamayı kapatın. Proje kökünde ayrı bir Python 3.12 ortamı kullanın.
+Aşağıdaki komutlar eğitim bağımlılığını kurar, ağırlıkları ve sonuçları
+yeniden yazar. Normal kullanımda bu işlem gerekmez.
+  py -3.12 -m venv .venv
+  .venv\Scripts\python.exe -m pip install numpy==2.3.5
+  .venv\Scripts\python.exe model\egit.py
+veri.txt satırlarında ilk alan PDF sayfası, ikinci alan eğitim ifadeleri,
+üçüncü alan bağımsız değerlendirme sorularıdır. Alan ayracı | işaretidir.
+Soru bazında tahminler model/sonuclar.json dosyasında tutulur.
+
+İSTEĞE BAĞLI ÜRETKEN YANIT
+OPENAI_API_KEY tanımlanırsa API kullanımı ücret doğurabilir. Soru, seçilen
+PDF sayfalarının metni ve ilgili haber başlıkları OpenAI'ye gönderilir.
+Anahtar pakete dahil değildir. Güvenli giriş için PowerShell 7 üzerinden
+proje klasöründe aşağıdaki komutları çalıştırın.
+  $env:OPENAI_API_KEY = Read-Host "API anahtarı" -MaskInput
+  .\BASLAT.cmd
+Model varsayılan olarak gpt-4.1-mini'dir. OPENAI_MODEL ile değiştirilebilir.
+API başarısız olduğunda uygulama yerel yanıta döner.
+
+YEREL HTTP ARAYÜZÜ
+GET  /api/day       Bugüne ait eşleşmeler
+GET  /api/archive   Örnek bülten
+POST /api/chat      JSON gövdesi {"question":"Korelasyon nedir?"}
+POST /api/refresh   JSON gövdesi {}
+POST isteklerinde Content-Type olarak application/json kullanılır.
+Bülten, uygulama açıkken başlangıçta ve saatte bir yenilenir.
+Uygulama eğitim amaçlıdır. Alım satım tavsiyesi veya canlı fiyat sağlamaz.

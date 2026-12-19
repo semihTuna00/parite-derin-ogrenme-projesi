@@ -1,0 +1,271 @@
+{
+  "ozet": {
+    "mimari": [
+      656,
+      48,
+      24,
+      12
+    ],
+    "egitim": 384,
+    "test": 36,
+    "dogru": {
+      "ag": 34,
+      "kural": 24,
+      "birlesik": 32
+    }
+  },
+  "tahminler": [
+    {
+      "soru": "Forward ve spot arasındaki fark nedir",
+      "hedef": 14,
+      "ag": 14,
+      "kural": 14,
+      "birlesik": 14
+    },
+    {
+      "soru": "Valör tarihi neden önemlidir",
+      "hedef": 14,
+      "ag": 14,
+      "kural": null,
+      "birlesik": 14
+    },
+    {
+      "soru": "Dövizi ileride teslim etmek nasıl çalışır",
+      "hedef": 14,
+      "ag": 14,
+      "kural": 24,
+      "birlesik": 24
+    },
+    {
+      "soru": "Alışla satış arasındaki makas neyi değiştirir",
+      "hedef": 16,
+      "ag": 16,
+      "kural": 16,
+      "birlesik": 16
+    },
+    {
+      "soru": "Stop emri hangi amaçla verilir",
+      "hedef": 16,
+      "ag": 16,
+      "kural": 26,
+      "birlesik": 16
+    },
+    {
+      "soru": "Bir pip ne kadar",
+      "hedef": 16,
+      "ag": 16,
+      "kural": 16,
+      "birlesik": 16
+    },
+    {
+      "soru": "Merkez bankaları dövizi nasıl etkiler",
+      "hedef": 24,
+      "ag": 24,
+      "kural": 24,
+      "birlesik": 24
+    },
+    {
+      "soru": "Siyasi gerginlikte güvenli liman aranır mı",
+      "hedef": 24,
+      "ag": 24,
+      "kural": 24,
+      "birlesik": 24
+    },
+    {
+      "soru": "Faiz artışı kuru etkiler mi",
+      "hedef": 24,
+      "ag": 24,
+      "kural": 24,
+      "birlesik": 24
+    },
+    {
+      "soru": "İstihdam rakamı tahmini aşarsa ne olur",
+      "hedef": 26,
+      "ag": 26,
+      "kural": 26,
+      "birlesik": 26
+    },
+    {
+      "soru": "Enflasyon beklenenden düşük geldiğinde neye bakılır",
+      "hedef": 26,
+      "ag": 26,
+      "kural": 46,
+      "birlesik": 26
+    },
+    {
+      "soru": "Büyüme verisini nasıl okuyayım",
+      "hedef": 26,
+      "ag": 26,
+      "kural": 26,
+      "birlesik": 26
+    },
+    {
+      "soru": "Hareketli ortalamalar trendi gösterir mi",
+      "hedef": 32,
+      "ag": 32,
+      "kural": 32,
+      "birlesik": 32
+    },
+    {
+      "soru": "RSI nerede kullanılır",
+      "hedef": 32,
+      "ag": 32,
+      "kural": 32,
+      "birlesik": 32
+    },
+    {
+      "soru": "Grafikteki mumlar ne anlatır",
+      "hedef": 32,
+      "ag": 32,
+      "kural": 32,
+      "birlesik": 32
+    },
+    {
+      "soru": "Korelasyonun kalıcı olduğunu nasıl anlarız",
+      "hedef": 38,
+      "ag": 38,
+      "kural": 38,
+      "birlesik": 38
+    },
+    {
+      "soru": "İki varlık neden beraber hareket eder",
+      "hedef": 38,
+      "ag": 38,
+      "kural": null,
+      "birlesik": 38
+    },
+    {
+      "soru": "Tahvil ile kur arasındaki bağlantı nedir",
+      "hedef": 38,
+      "ag": 38,
+      "kural": 24,
+      "birlesik": 38
+    },
+    {
+      "soru": "Aşırı özgüvenin sakıncası nedir",
+      "hedef": 42,
+      "ag": 42,
+      "kural": null,
+      "birlesik": 42
+    },
+    {
+      "soru": "Yalnızca fikrimi doğrulayan haberlere bakıyorum",
+      "hedef": 42,
+      "ag": 42,
+      "kural": 46,
+      "birlesik": 46
+    },
+    {
+      "soru": "İşlem psikolojisi neden önemli",
+      "hedef": 42,
+      "ag": 42,
+      "kural": 42,
+      "birlesik": 42
+    },
+    {
+      "soru": "Haber zaten fiyatlanmış olabilir mi",
+      "hedef": 46,
+      "ag": 46,
+      "kural": 46,
+      "birlesik": 46
+    },
+    {
+      "soru": "Başkanın konuşması nasıl okunur",
+      "hedef": 46,
+      "ag": 46,
+      "kural": 46,
+      "birlesik": 46
+    },
+    {
+      "soru": "Piyasa bir açıklamayı önceden hesaba katmış mıdır",
+      "hedef": 46,
+      "ag": 52,
+      "kural": 46,
+      "birlesik": 46
+    },
+    {
+      "soru": "Kaldıracın sermayeye etkisi nedir",
+      "hedef": 49,
+      "ag": 49,
+      "kural": 25,
+      "birlesik": 49
+    },
+    {
+      "soru": "On kat kaldıraç kullanınca ne olur",
+      "hedef": 49,
+      "ag": 49,
+      "kural": 49,
+      "birlesik": 49
+    },
+    {
+      "soru": "Serbest sermayem nasıl hesaplanır",
+      "hedef": 49,
+      "ag": 49,
+      "kural": 25,
+      "birlesik": 25
+    },
+    {
+      "soru": "Kaç lot ile işlem açmalıyım",
+      "hedef": 52,
+      "ag": 14,
+      "kural": 52,
+      "birlesik": 52
+    },
+    {
+      "soru": "Pozisyonumu nasıl boyutlandırırım",
+      "hedef": 52,
+      "ag": 52,
+      "kural": 52,
+      "birlesik": 52
+    },
+    {
+      "soru": "İşlem başına ne kadar risk alınır",
+      "hedef": 52,
+      "ag": 52,
+      "kural": 52,
+      "birlesik": 52
+    },
+    {
+      "soru": "Direnç aşılıp geri dönülürse ne olur",
+      "hedef": 35,
+      "ag": 35,
+      "kural": 35,
+      "birlesik": 35
+    },
+    {
+      "soru": "Sahte kırılım nasıl anlaşılır",
+      "hedef": 35,
+      "ag": 35,
+      "kural": 35,
+      "birlesik": 35
+    },
+    {
+      "soru": "Destek altındaki kapanışı nasıl yorumlarım",
+      "hedef": 35,
+      "ag": 35,
+      "kural": 35,
+      "birlesik": 35
+    },
+    {
+      "soru": "İşlemlerimi neden kaydetmeliyim",
+      "hedef": 72,
+      "ag": 72,
+      "kural": null,
+      "birlesik": 72
+    },
+    {
+      "soru": "Günlük tutmanın faydası nedir",
+      "hedef": 72,
+      "ag": 72,
+      "kural": 72,
+      "birlesik": 72
+    },
+    {
+      "soru": "İşlem sonucunu kontrol edebilir miyim",
+      "hedef": 72,
+      "ag": 72,
+      "kural": null,
+      "birlesik": null
+    }
+  ]
+}

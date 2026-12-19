@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pem
+*.key
+python/
+kaynak/Bookey.pdf
+kaynak/pages.json
+*.pdf
+uygulama/*.xml
+uygulama/*.tmp
